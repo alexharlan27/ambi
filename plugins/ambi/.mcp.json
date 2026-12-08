@@ -2,7 +2,7 @@
   "mcpServers": {
     "ambi": {
       "type": "http",
-      "url": "https://www.summitresume.com/api/ambi/mcp"
+      "url": "https://careeros-ambi.vercel.app/api/ambi/mcp"
     }
   }
 }
