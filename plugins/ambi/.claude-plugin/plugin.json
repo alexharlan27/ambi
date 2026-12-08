@@ -1,0 +1,10 @@
+{
+  "name": "ambi",
+  "version": "0.1.0",
+  "description": "Ambi, your CareerOS career agent: tailored resumes, cover letters, career walking decks, networking messages, LinkedIn profile updates, interview prep, and your job and networking trackers, in CareerOS's formats",
+  "author": {
+    "name": "CareerOS"
+  },
+  "repository": "https://github.com/alexharlan27/ambi",
+  "keywords": ["resume", "career", "cover letter", "networking", "interview"]
+}
